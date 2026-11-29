@@ -145,6 +145,7 @@ gliter.textobj-gliter.textobj-options	gliter.textobj.txt	/*gliter.textobj-gliter
 gliter.textobj-gliter.textobj-separators	gliter.textobj.txt	/*gliter.textobj-gliter.textobj-separators*
 gliter.textobj-gliter.textobj-stolen-from-vim	gliter.textobj.txt	/*gliter.textobj-gliter.textobj-stolen-from-vim*
 gliter.textobj-gliter.textobj-where-gliter-differs-—-and-where-it-matches	gliter.textobj.txt	/*gliter.textobj-gliter.textobj-where-gliter-differs-—-and-where-it-matches*
+gliter.textobj-gliter.textobj-wrapped-objects-—-any-plugin’s-text-objects	gliter.textobj.txt	/*gliter.textobj-gliter.textobj-wrapped-objects-—-any-plugin’s-text-objects*
 gliter.textobj-table-of-contents	gliter.textobj.txt	/*gliter.textobj-table-of-contents*
 gliter.textobj.txt	gliter.textobj.txt	/*gliter.textobj.txt*
 gliter.tohtml-gliter.tohtml	gliter.tohtml.txt	/*gliter.tohtml-gliter.tohtml*
