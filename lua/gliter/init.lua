@@ -39,7 +39,10 @@
 ---                         and seek — the next pair after the
 ---                         cursor first, then back to the one
 ---                         before it, then the nearest by
----                         distance; in"/il" force a direction
+---                         distance; in"/il" force a direction;
+---                         and the same family on top of any other
+---                         plugin's objects (wrap 'u': iu nearest,
+---                         inu/ilu forced)
 ---   gliter.sessions       :mksession with a memory: sessions saved in
 ---                         their project, a floating list to activate
 ---                         them, saving again updates
