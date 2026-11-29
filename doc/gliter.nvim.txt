@@ -484,6 +484,18 @@ The full options table — every option, every module ~
         reclaim = true,              -- re-assert the keys when something
                                      -- maps over them (the last mapping
                                      -- created wins in Vim)
+        wrap = {},                   -- foreign base keys whose i<key>/
+                                     -- in<key>/il<key> family setup builds
+                                     -- on top of YOUR own { 'o', 'x' }
+                                     -- mapping for the key — at `u` or at
+                                     -- `iu`, either place (any plugin's
+                                     -- text object: various-textobjs,
+                                     -- mini.ai, treesitter-textobjects):
+                                     -- wrap 'u' and `iu` is targets.vim's
+                                     -- nearest-with-lookahead, `inu`/`ilu`
+                                     -- force the direction; the rhs is read
+                                     -- live at every press, so the mapping
+                                     -- can be remade anytime
       },
       sessions = {
         file_name = 'Session.vim',   -- the session file's name inside the
@@ -1254,6 +1266,14 @@ buffer), `<Leader>lS` sends it and jumps in, `<Leader>ll` sends the line,
 `<Leader>lb` the buffer — a send with no live REPL starts one. `<Leader>le`
 evaluates headless: no REPL opened, the output in gliter.make’s compilation
 buffer.
+
+It also adds the seek behaviors the plugin that made your objects already has
+**on top of** any other plugin’s text objects: map the base key yourself
+(`vim.keymap.set({ 'o', 'x' }, 'iu', vt.url)` — or `'u'`), call
+`require('gliter.textobj').wrap('u')` — or pass the key in setup’s `wrap`
+list — and `iu` behaves exactly as `i"` does: the object the cursor is on or
+inside, else the next one on the line, else the last one, else the nearest one
+within `seek_lines`.
 
 Full documentation: doc/gliter.repl.md <doc/gliter.repl.md>.
 
